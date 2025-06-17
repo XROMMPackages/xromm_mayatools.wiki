@@ -7,7 +7,7 @@ The latest version can be downloaded [here](https://github.com/XROMMPackages/xro
 
 see [xromm wiki](https://gitbook.brown.edu/xromm) for a list of other XROMM software and documentation
 
-XROMM_MayaToolsShelf_Screenshot 2023-12-30 141450.jpg
+![image](https://github.com/user-attachments/assets/fc6c6c8b-16e8-4e55-b7ef-456aadaf75f3)
 
 Shelf Tools
 * [setpath](https://github.com/XROMMPackages/xromm_mayatools/wiki/setpath)
@@ -30,6 +30,5 @@ Shelf Tools
 * [Hshd](https://github.com/XROMMPackages/xromm_mayatools/wiki/Hshd)
 * [GE](https://github.com/XROMMPackages/xromm_mayatools/wiki/GE)
 * [Snip](https://github.com/XROMMPackages/xromm_mayatools/wiki/exAnim)
-* [distkey](https://github.com/XROMMPackages/xromm_mayatools/wiki/distkey)
-* [keyVis](https://github.com/XROMMPackages/xromm_mayatools/wiki/keyVis)
+
 
