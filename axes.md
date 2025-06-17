@@ -10,7 +10,9 @@ Steps
 1. Select whether you would like axes to be created as a Single Object, or for each axis to be created as a Separate object, using the radio buttons.
 
 *Hemi Axes*
+
 ![image](https://github.com/user-attachments/assets/d407cfc2-a31a-40f3-b70c-d2b869853cff)
 
 *Full axes*
+
 ![image](https://github.com/user-attachments/assets/087a97a1-f48a-4483-917f-68cfff04c4a6)
