@@ -2,13 +2,13 @@ The exp tool allows you to export various kinds of data from Maya. Before openin
 
 ![image](https://github.com/user-attachments/assets/28962578-5515-4587-b05e-cb5aca5d95c5)
 
-##Steps
+## Steps
 
 * Using the radio buttons, select the data type you want to export and the coordinate system.
 * Enter the frame range* from which you want to export data using the Start frame and End frame boxes.
 * Select header options for your file. Note: if you choose to remove frame spacing with NANs, row headers will automatically be selected to help keep track of what frames you have exported.
 
-##Advanced Options
+## Advanced Options
 
 Another way to select a frame range is by using the radio buttons that appear under "Start and end frames from."
 
