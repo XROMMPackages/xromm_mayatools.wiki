@@ -7,7 +7,7 @@ The latest version can be downloaded [here](https://github.com/XROMMPackages/xro
 
 see [xromm wiki](https://gitbook.brown.edu/xromm) for a list of other XROMM software and documentation
 
-<img width="1299" height="94" alt="01xromm266shelf" src="https://github.com/user-attachments/assets/93eb8c2f-103d-443a-89e6-e1f261da3fb0" />
+<img width="780" height="106" alt="01xromm266shelf" src="https://github.com/user-attachments/assets/3802bdfd-96cb-4c66-bea7-a2950083a9e7" />
 
 Shelf Tools
 * [setpath](https://github.com/XROMMPackages/xromm_mayatools/wiki/setpath)
