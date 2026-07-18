@@ -1,3 +1,4 @@
+
 XROMM Maya Tools Shelf Overview
 XROMM_MayaTools are a set of maya-embedded-language (.mel) scripts and a Maya shelf toolbar for XROMM workflow processes. David Baier, Associate Professor of Biology at Providence College, is the primary developer.
 
@@ -7,7 +8,7 @@ The latest version can be downloaded [here](https://github.com/XROMMPackages/xro
 
 see [xromm wiki](https://gitbook.brown.edu/xromm) for a list of other XROMM software and documentation
 
-<img width="1695" height="94" alt="01xromm266shelf" src="https://github.com/user-attachments/assets/8aa26938-7bdd-4ea0-95d9-761a5e4bc3aa" />
+<img width="1695" height="94" alt="01xromm266shelf" src="https://github.com/user-attachments/assets/6b66969e-1b89-479c-a008-910e21d4e50d" />
 
 Shelf Tools
 * [setpath](https://github.com/XROMMPackages/xromm_mayatools/wiki/setpath)
