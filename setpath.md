@@ -1,3 +1,3 @@
 setpath allows the user to choose Maya_Script_Path and Python_Script_Path directories. Maya will look in newly added folders for scripts each time you start Maya.
 
-![image](https://github.com/user-attachments/assets/44d4ba9d-20df-469c-8c7f-fce50e904f20)
+<img width="510" height="597" alt="06_setpaths" src="https://github.com/user-attachments/assets/f2bf9c17-01de-4d91-9b94-ca7bbe445746" />
