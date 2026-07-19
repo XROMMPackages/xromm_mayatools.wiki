@@ -1,14 +1,11 @@
-vAvg calculates centroid for each individual marker based on the average position of selected verticies.
+vAvg calculates centroid for each individual marker based on the average position of selected vertices.
 
-![image](https://github.com/user-attachments/assets/ee7bf73b-5351-461f-962d-d61ea8167296)
-![image](https://github.com/user-attachments/assets/ee7bf73b-5351-461f-962d-d61ea8167296)
+<img width="306" height="224" alt="07_vAvg" src="https://github.com/user-attachments/assets/c7e36af1-f765-48b5-a2c5-898a7717bbcb" />
 
 Steps
-
-1. Select the marker object.
 1. Click vAvg on the XROMM tool shelf.
-1. Right click-hold and select vertex from the marking menu.
-1. Drag your mouse over a single marker (selected vertices should become yellow).
-1. In the Marker Name box, enter a name for the marker.
-1. Press the Calculate Centroid button and a locator will be created.
-1. Repeat steps 3 - 8 for each marker.
+2. Type a name for your marker in the text field
+3. Right click-hold on your mesh and select vertex from the marking menu.
+4. Left click drag around chosen vertices (selected vertices should become yellow).
+5. Press the Calculate Centroid button and a locator will be created.
+6. Repeat steps 3 - 8 for each marker.
