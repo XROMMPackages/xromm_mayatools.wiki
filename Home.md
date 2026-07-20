@@ -10,6 +10,7 @@ see [xromm wiki](https://gitbook.brown.edu/xromm) for a list of other XROMM soft
 <img width="780" height="106" alt="01xromm266shelf" src="https://github.com/user-attachments/assets/3802bdfd-96cb-4c66-bea7-a2950083a9e7" />
 
 Shelf Tools
+* [XMA](https://github.com/XROMMPackages/xromm_mayatools/wiki/XMA)
 * [setpath](https://github.com/XROMMPackages/xromm_mayatools/wiki/setpath)
 * [xconfig](https://github.com/XROMMPackages/xromm_mayatools/wiki/xconfig)
 * [vAvg](https://github.com/XROMMPackages/xromm_mayatools/wiki/vAvg)
