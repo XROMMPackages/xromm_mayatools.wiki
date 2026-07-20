@@ -11,9 +11,11 @@ A group of all marker centroids is created with their respective marker mesh as 
 CT Marker export2(Ctex2) is immediately opened.
 
 Before:
+
 <img width="694" height="589" alt="07_vAvg2CoMBefore" src="https://github.com/user-attachments/assets/c8806e28-68b8-4ed0-86d3-91a4663ee547" />
 
 After:
-<img width="1216" height="591" alt="07_vAvg2CoMAfter" src="https://github.com/user-attachments/assets/c43e1347-b091-4d54-8a32-56013cb933a7" />
+
+<img width=70% alt="07_vAvg2CoMAfter" src="https://github.com/user-attachments/assets/c43e1347-b091-4d54-8a32-56013cb933a7" />
 
 
