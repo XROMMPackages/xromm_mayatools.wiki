@@ -3,7 +3,7 @@ XROMM_MayaTools are a set of maya-embedded-language (.mel) scripts and a Maya sh
 
 XROMM_MayaTools are used to calculate marker centroids from CT scans, animate XROMM data, import X-ray camera reconstructions, create joint coordinate systems, and export XROMM data.
 
-The latest version can be downloaded [here](https://github.com/XROMMPackages/xromm_mayatools/tree/master/scripts). See below for a detailed description of how to use each tool.
+The latest version can be downloaded [here](https://github.com/XROMMPackages/XROMM_MayaTools/releases). See below for a detailed description of how to use each tool.
 
 see [xromm wiki](https://gitbook.brown.edu/xromm) for a list of other XROMM software and documentation
 
