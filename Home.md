@@ -14,7 +14,7 @@ Shelf Tools
 * [setpath](https://github.com/XROMMPackages/xromm_mayatools/wiki/setpath)
 * [xconfig](https://github.com/XROMMPackages/xromm_mayatools/wiki/xconfig)
 * [vAvg](https://github.com/XROMMPackages/xromm_mayatools/wiki/vAvg)
-* [vAv2 and CoM](https://github.com/XROMMPackages/xromm_mayatools/wiki/vAv2 and CoM)
+* [vAv2 and CoM](https://github.com/XROMMPackages/xromm_mayatools/wiki/vAv2-and-CoM)
 * [CTex](https://github.com/XROMMPackages/xromm_mayatools/wiki/CTex)
 * [imp](https://github.com/XROMMPackages/xromm_mayatools/wiki/imp)
 * [exp](https://github.com/XROMMPackages/xromm_mayatools/wiki/exp)
