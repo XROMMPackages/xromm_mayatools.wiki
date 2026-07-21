@@ -1,4 +1,5 @@
-# Extract Animation and scale timing.
+# Snip
+Extract Animation and scale timing.
 
 ![image](https://github.com/user-attachments/assets/3e6c3708-e178-4a22-9cdf-97b4d7f01dc5)
 
