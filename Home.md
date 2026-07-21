@@ -34,7 +34,7 @@ Shelf Tools
 * [* (spaceLocator)](https://github.com/XROMMPackages/xromm_mayatools/wiki/*)
 * [bRnm (batchRenameSelected)](https://github.com/XROMMPackages/xromm_mayatools/wiki/bRnm)
 * [shdrOpt (objShaderOptions)](https://github.com/XROMMPackages/xromm_mayatools/wiki/shdrOpt)
-* [qckVis (quickVisTool)](https://github.com/XROMMPackages/xromm_mayatools/wiki/bRnm)
+* [qckVis (quickVisTool)](https://github.com/XROMMPackages/xromm_mayatools/wiki/qkVis)
 * [Hgph (hyperGraph)](https://github.com/XROMMPackages/xromm_mayatools/wiki/Hgph)
 * [Hshd (hyperShade)](https://github.com/XROMMPackages/xromm_mayatools/wiki/Hshd)
 * [GE (GraphEditor)](https://github.com/XROMMPackages/xromm_mayatools/wiki/GE)
