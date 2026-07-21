@@ -27,7 +27,7 @@ Shelf Tools
 * [xIm (xcamImageChange)](https://github.com/XROMMPackages/xromm_mayatools/wiki/xIm)
 * [axes (axesCreateUI)](https://github.com/XROMMPackages/xromm_mayatools/wiki/axes)
 * [axAdj (axesAdjUI)](https://github.com/XROMMPackages/xromm_mayatools/wiki/axAdj)
-* [INRTAxes (xromm.py)](https://github.com/XROMMPackages/xromm_mayatools/wiki/INRTAxes )
+* [INRTAxes (xromm.py)](https://github.com/XROMMPackages/xromm_mayatools/wiki/INRTAxes)
 * [oRel (oRelFast)](https://github.com/XROMMPackages/xromm_mayatools/wiki/oRel)
 * [PSDR (animPanScan)](https://github.com/XROMMPackages/xromm_mayatools/wiki/PSDR)
 * [PStrn (animPanScanShaderChange)](https://github.com/XROMMPackages/xromm_mayatools/wiki/PStrn)
