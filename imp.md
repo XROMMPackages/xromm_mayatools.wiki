@@ -1,5 +1,17 @@
-Imports data from .csv, .obj, and Inertia.csv files.
+**Basic Window**
+imports primary exports from XMAlab
 
+<img width="333" height="308" alt="impdata2rigid" src="https://github.com/user-attachments/assets/2670cf56-3074-4073-96b6-d4df7dac9e61" />
+
+* Select 3D Pts, click Import, and choose file or files from XMAlab 3dpts export
+* Select Rigid Body, Click  Import, and choose file or files from XMAlab 3dpts export.
+ 
+_Note_ It is expected that you have rigid body objects selected in the same order as your file selection. When Rigid body is selected, a list of selected objects in their order of selection appears.
+
+
+
+
+**Advanced Import Options**
 * Click impObjs to select and import .obj files.
 * Click impInertias to select and import *Inertia.csv files.
 * * Inertia.csv files are exported from Matlab skelProperties package and creates an inertial axis object
