@@ -41,7 +41,7 @@ Shelf Tools
 * [wft (wireFrameToggle)](https://github.com/XROMMPackages/xromm_mayatools/wiki/wft)
 * [Snip (extractSubsetAnimUI)](https://github.com/XROMMPackages/xromm_mayatools/wiki/Snip)
 * [distKey (pointConnectSegmentKeyframe2)](https://github.com/XROMMPackages/xromm_mayatools/wiki/distKey)
-* [keyVis (seeKeysOnly2)](https://github.com/XROMMPackages/xromm_mayatools/wiki/exAnim)
+* [keyVis (seeKeysOnly2)](https://github.com/XROMMPackages/xromm_mayatools/wiki/keyVis)
 * github links to github.com/XROMMPackages/XROMM_MayaTools - check for new versions, report bugs.
 
 
