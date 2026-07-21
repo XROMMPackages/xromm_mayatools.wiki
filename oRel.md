@@ -12,3 +12,11 @@ oRel can be used to calculate the motion of one object relative to another in th
 
 This creates a data node (a locator) with rotations and translations that can be viewed in the Graph Editor and/or exported.
 
+**Note**: the object of interest may not be the animated objects. Many types of relationships can affect an objects transforms including parenting relationships, connected attributes, constraints, and expressions. When calculating Orel, Keyframes are taken from a single object based on the following order.
+1. The object itself
+2. Its direct parent
+3. A node above the parent in the hierarchy
+4. A connections driving the object itself (Connected Attr, Constraint, Expression)
+5. A connections driving the direct parent of the object (Connected Attr, Constraint, Expression)
+6. A connections driving the A node above the parent in the hierarchy (Connected Attr, Constraint, Expression)
+
