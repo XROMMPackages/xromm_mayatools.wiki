@@ -10,4 +10,5 @@ oRel can be used to calculate the motion of one object relative to another in th
 4. Click "Output relative data."
 5. Click "Close" to exit the dialog box.
 
-This creates a data node with rotations and translations that can be viewed in the Graph Editor.
+This creates a data node (a locator) with rotations and translations that can be viewed in the Graph Editor and/or exported.
+
