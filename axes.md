@@ -9,8 +9,8 @@ The axes tool allows you to create a large, red-green-blue, tri-axial coordinate
 
 ### Steps
 
-1. Replace "axes1" with the name you'd like to give your axes in the Name box.
-2. Set the size in cm.
+1. Type axes Name
+2. Type the size in cm.
 3. Select whether you would like Hemi or Full axes (see examples below) using the radio buttons.
 4. Select whether you would like axes to be created as a Single Object, or for each axis to be created as a Separate object, using the radio buttons.
 
