@@ -5,6 +5,8 @@ imports primary exports from XMAlab
 
 * Select 3D Pts, click Import, and choose file or files from XMAlab 3dpts export
 * Select Rigid Body, Click  Import, and choose file or files from XMAlab 3dpts export.
+
+Hide objects checkbox will keyframe the visibility such that the object is hidden on frames without data.
  
 _Note_ It is expected that you have rigid body objects selected in the same order as your file selection. When Rigid body is selected, a list of selected objects in their order of selection appears.
 
