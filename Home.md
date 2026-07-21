@@ -38,7 +38,7 @@ Shelf Tools
 * [Hgph (hyperGraph)](https://github.com/XROMMPackages/xromm_mayatools/wiki/Hgph)
 * [Hshd (hyperShade)](https://github.com/XROMMPackages/xromm_mayatools/wiki/Hshd)
 * [GE (GraphEditor)](https://github.com/XROMMPackages/xromm_mayatools/wiki/GE)
-* [wft (wireFrameToggle)](https://github.com/XROMMPackages/xromm_mayatools/wiki/exAnim)
+* [wft (wireFrameToggle)](https://github.com/XROMMPackages/xromm_mayatools/wiki/wft)
 * [Snip (extractSubsetAnimUI)](https://github.com/XROMMPackages/xromm_mayatools/wiki/exAnim)
 * [distKey (pointConnectSegmentKeyframe2)](https://github.com/XROMMPackages/xromm_mayatools/wiki/exAnim)
 * [keyVis (seeKeysOnly2)](https://github.com/XROMMPackages/xromm_mayatools/wiki/exAnim)
