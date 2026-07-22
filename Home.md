@@ -31,7 +31,7 @@ Shelf Tools
 * [oRel (oRelFast)](https://github.com/XROMMPackages/xromm_mayatools/wiki/oRel)
 * [PSDR (animPanScan)](https://github.com/XROMMPackages/xromm_mayatools/wiki/PSDR)
 * [PStrn (animPanScanShaderChange)](https://github.com/XROMMPackages/xromm_mayatools/wiki/PStrn)
-* [* (spaceLocator)](https://github.com/XROMMPackages/xromm_mayatools/wiki/*)
+* [* (spaceLocator)](https://github.com/XROMMPackages/xromm_mayatools/wiki/locator)
 * [bRnm (batchRenameSelected)](https://github.com/XROMMPackages/xromm_mayatools/wiki/bRnm)
 * [shdrOpt (objShaderOptions)](https://github.com/XROMMPackages/xromm_mayatools/wiki/shdrOpt)
 * [qckVis (quickVisTool)](https://github.com/XROMMPackages/xromm_mayatools/wiki/qkVis)
